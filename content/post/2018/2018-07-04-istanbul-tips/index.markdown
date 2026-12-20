@@ -71,9 +71,9 @@ Some quick notes:
 * Multiple people can use it.
 * The vending/refilling machines are available at every metro and tram station.
 * Buy them from the vending machines and not the kiosks (or shops or your hotel) that advertise the card. They charge more.
-* Each trip regardless of the medium (tram, metro, bus) is 2.60 Liras. 
+* Each trip regardless of the medium (tram, metro, bus) is 2.60 Liras.
 * Only get your card from the machines. Avoid people who try to sell you cards even if it's a deal. Avoid buying them from the hotels. In general, don't buy anything directly from your hotel.
-    * When we went to the Taksim metro station to buy our initial IstanbulKart, a man approached us and tried to sell us a card with 19 Liras on it for 30 dollars. He wanted to sell something that would have cost us 25 Liras (19 charge + 6 card) for 141 Liras. He got very defensive when we said we just want to buy it from the machine.
+  * When we went to the Taksim metro station to buy our initial IstanbulKart, a man approached us and tried to sell us a card with 19 Liras on it for 30 dollars. He wanted to sell something that would have cost us 25 Liras (19 charge + 6 card) for 141 Liras. He got very defensive when we said we just want to buy it from the machine.
 
 ## BiTaksi
 Uber was recently banned in Istanbul. BiTaksi is similar to Uber but for Taxis. You can rate drivers and see your route. This means they cannot take you on the scenic route and if they do, you can discover it. BiTaksi needs internet to start but you usually have WiFi at your hotel. More on getting internet later.
@@ -95,7 +95,7 @@ It also has a handy fare calculator. So you can have a good idea of what the far
 * You can add your credit card to avoid using cash. This way you don't need to worry about having cash or bill-swapping. My Chase Sapphire Preferred credit card worked.
 * When you sit in the taxi, make sure the taximeter is started before the trip starts. **The initial value should be 4.00 Liras**. If it's not, make sure they restart it. The taximeter in older cars is near the gear and in newer cars on the left side of the rear-view mirror.
 * Get out if:
-    * The driver claims the taximeter is not working at the start. If it's in the middle of the trip, ask them to stop the taxi so you can get out.
+  * The driver claims the taximeter is not working at the start. If it's in the middle of the trip, ask them to stop the taxi so you can get out.
 * There are no day or night rates in Istanbul anymore, all taxis use the same rate.
 * At the end of the trip, the drive usually rounds up the fare (e.g. 12.25 to 13) and puts it in the app. You can either pay cash or use your credit card.
 * You can add a tip, it's not customary to tip taxi drivers in Turkey. I tipped a couple because they came and found us.
@@ -134,7 +134,6 @@ The bus will say `Havatas` on it. Here's a picture I grabbed from https://havali
 {{< imgcap title="Havabus picture from havalimanlari.net" src="07-havabus.jpg" >}}
 
 You can see more info on [havalimanlari.net](https://havalimanlari.net/istanbul-ataturk-havalimani-havaalani-airport-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-flughafen-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-luchthaven-%D9%85%D8%B7%D8%A7%D8%B1-aeropuerto-a%C3%A9roport/istanbul-ataturk-havalimani-otobus-bus-havatas-havabus-servis-guzergahi-duraklari-tarifesi-seferleri.html)
-
 
 # Get Money
 Turkey is not part of the European Union although most places want to charge tourists in Euro. The currency is Turkish Liras. If you have a debit card that is usable in local ATMs, you will not run out of money. There are plenty of ATMs around.
@@ -178,11 +177,6 @@ Here's a good page about the vendors and their prices:
 Unfortunately being a tourist city, not a lot of people speak English. Being Persian speakers, we could understand some words because Persian uses a lot of imported words from Turkish and Arabic.
 
 Our solution was using Google Translate. Download offline English and Turkish packages to your phone. Then type what you want and let it translate. Even if the translation is not correct, the word-by-word translated text usually conveys the meaning.
-
-# US Consulate in Istanbul
-This section only talks about Americans visiting the US consulate in Istanbul. I wish someone had told me but if you are going there to do something with the ACS (American Citizen Services) unit, you do not need to stand in the long visa line. You just go and talk to the guy with the iPad, show your US passport, and then go to the security door to be let in. I made the mistake of standing in the visa line for 30 minutes until the security guard noticed and let me in.
-
-I should say, it's still internally weird to think of myself as an American citizen.
 
 # Conclusion
 These are things I wish I knew before visiting Istanbul. I liked the city and most of the people. Hopefully, these can help someone else.

@@ -44,12 +44,10 @@ The best things you can do are 1. find a great CPA and immigration attorney
 and 2. become very familiar with the tax treaty between the US and the country
 where you live or hold assets and the US immigration system.
 
-I am American-Canadian[^ft-cad], among other things, and have financial accounts
-in Canada. Fortunately, I have a great preparer and know the US-Canada tax
-treaty (and our immigration system) to some extent. I am lucky because it's
-probably one of the most comprehensive tax treaties (as far as these go).
-
-[^ft-cad]: Associate European as of today.
+I have assets in both Canada and the US. Fortunately, I have a great preparer
+and know the US-Canada tax treaty (and our immigration system) to some extent. I
+am lucky because it's probably one of the most comprehensive tax treaties (as
+far as these go).
 
 # Methodology
 LLMs excel at categorization, summarization, and data extraction. Every year I

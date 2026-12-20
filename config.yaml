@@ -2,7 +2,7 @@
 
 baseurl: "https://parsiya.net/"
 disablePathToLower: false
-languageCode: en-us
+locale: en-us
 title: Hackerman's Hacking Tutorials
 theme: Hugo-Octopress
 
@@ -56,6 +56,9 @@ menu:
 
   # Sidebar menu items.
   sidebar:
+    - Name: AI/LLM (lol)
+      URL: /categories/ai/
+      weight: 1
     - Name: Thick Client Proxying
       URL: /categories/thick-client-proxying/
       weight: 2
@@ -71,14 +74,11 @@ menu:
     - Name: Bug Bounty
       URL: /categories/bug-bounty/
       weight: 10
-    - Name: Blockchain (lol)
-      URL: /categories/blockchain/
-      weight: 15
     - Name: Crypto(graphy)
       URL: /categories/crypto/
       weight: 20
-    - Name: Burp Extension Development
-      URL: /categories/burp-extension/
+    - Name: Portswigger Burp
+      URL: /categories/burp/
       weight: 25
     - Name: Automation
       URL: /categories/automation/
@@ -86,12 +86,12 @@ menu:
     - Name: Reverse Engineering
       URL: /categories/reverse-engineering/
       weight: 35
-    - Name: WinAppDbg (use Frida instead)
-      URL: /categories/winappdbg/
+    - Name: Blockchain (lol)
+      URL: /categories/blockchain/
       weight: 40
-    - Name: AWSome.pw - S3 bucket squatting - my very "legit" branded vulnerability
-      URL: "https://awsome.pw"
-      weight: 45
+    # - Name: WinAppDbg (use Frida instead)
+    #   URL: /categories/winappdbg/
+    #   weight: 40
 
 # Parameters.
 params:
@@ -106,12 +106,11 @@ params:
   sidebarHeader: Who am I?
   # Appears directly under the sidebar header.
   sidebarText: |-
-    I am Parsia, a security engineer at Microsoft.
+    Parsia, a security engineer at Microsoft.
     
-    I write about application security, cryptography, static analysis, and
-    (of course) videogames.
+    I like application security, cryptography, static analysis, and videogames.
 
-    Click on [About Me!](/about/) to know more. Contact me via any of these ways.
+    Click on [About Me!](/about/) to know more. Contacts are below:
 
   # Enable links in the side bar. They are under menu.sidebar.
   sidebarMenuEnabled: true
@@ -119,20 +118,14 @@ params:
   sidebarMenuHeader: Collections
 
   # Sidebar links
-  # bitbucket: "https://bitbucket.org/parsiya/" # I am not really active on bitbucket.
-  mastodon: "https://infosec.exchange/@parsiya"
+  # mastodon: "https://infosec.exchange/@parsiya"
   twitter: "https://twitter.com/cryptogangsta/"
-  # keybase: "https://keybase.io/parsiya/"
   github: "https://github.com/parsiya/"
   linkedin: "https://www.linkedin.com/in/parsiya"
   
-
   # 404 page. Header and text.
   notfoundHeader: There's nothing here.
   notfoundText: You can never go back.
-
-  # Do not display all posts' content on the front page (and in pagination).
-  truncate: true
 
   # Author's name. Appears in metadata and under posts.
   author: Parsia
@@ -180,12 +173,7 @@ params:
 
 # markup for Hugo v.60+
 markup:
-  # Note to future me: The reason is because new links in Goldmark are not
-  # opened in a new tab by default. We can use the render hook to make it happen
-  # for just markdown links but not image links or linkify links (i.e., URLs in
-  # the markdown documents as-is). So before you come and waste a lot of time to
-  # switch to Goldmark, don't. Of course, unless this problem has been solved in
-  # Goldmark.
+  # Goodbye blackfriday, you have been deprecated.
   # defaultMarkdownHandler: blackfriday # use Blackfriday
   # blackFriday:
   #   fractions: false
@@ -195,9 +183,6 @@ markup:
   #   smartDashes: false
   #   smartypants: false
 
-  # Goodbye blackfriday, you have been deprecated.
-  # The render hook is not fired for linkify links in Goldmark so we have to
-  # replace all of them.
   goldmark:
     extensions:
       typographer: false
