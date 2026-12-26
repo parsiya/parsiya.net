@@ -3,7 +3,7 @@ title: "O(AI): Complete AI Work is a Bug"
 date: 2026-12-25T00:05:43-08:00
 draft: false
 toc: true
-$$url: /blog/oai/
+url: /blog/oai/
 twitterImage: 02.webp
 categories:
 - Automation
